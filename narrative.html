@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Narrative — Cool Breeze</title>
+<meta name="description" content="Screenplays in development from Cool Breeze.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img class="brand-mark" src="assets/cool-breeze-logo.jpg" alt="Cool Breeze Pictures logo">
+    COOL BREEZE
+  </a>
+  <nav class="site-nav">
+    <a href="index.html#work">Documentaries</a>
+    <a href="narrative.html">Narrative</a>
+    <a href="index.html#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- padding keeps the section from sliding under the header; adjust or remove if the gap looks off -->
+<main id="top" style="padding-top: 6rem;">
+
+  <!-- ============ SCREENPLAYS ============ -->
+  <section class="work" id="screenplays">
+    <p class="section-eyebrow">Scripted · In Development</p>
+    <h2 class="section-title">Screenplays</h2>
+
+    <div class="reel-grid">
+
+      <article class="reel-card">
+        <div class="reel-card-body">
+          <div class="reel-label">
+            <span class="reel-no">SCREENPLAY</span>
+          </div>
+          <h3>The Sun Sets in the West</h3>
+          <p>Logline coming soon.</p>
+          <a class="watch-link" href="#contact">Request the script →</a>
+        </div>
+      </article>
+
+      <article class="reel-card">
+        <div class="reel-card-body">
+          <div class="reel-label">
+            <span class="reel-no">SCREENPLAY</span>
+          </div>
+          <h3>Ace &amp; Spade</h3>
+          <p>In 1973, an overlooked young detective hires an old, washed-up British actor to play the detective in public while he works behind-the-scenes to solve a case from a Catholic priest bound by the Seal of Confession from revealing that someone is blackmailing his parishioners with their own confessions.</p>
+          <a class="watch-link" href="#contact">Request the script →</a>
+        </div>
+      </article>
+
+      <article class="reel-card">
+        <div class="reel-card-body">
+          <div class="reel-label">
+            <span class="reel-no">SCREENPLAY</span>
+          </div>
+          <h3>The Sound of Dead Silence</h3>
+          <p>After a mass shooting sends a landmark Second Amendment case to the Supreme Court, a veteran and mass-shooting survivor who defends gun rights and a journalist fighting for gun control are intertwined, each determined to expose the other’s blind spots, and each forced to confront their own.</p>
+          <a class="watch-link" href="#contact">Request the script →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <p class="footer-lead">Want to read a script? Tell us which one.</p>
+
+  <form id="contact-form" class="contact-form" action="https://formspree.io/f/xzebwyzq" method="POST">
+    <input type="text" name="name" placeholder="Name" data-fs-field required>
+    <span class="form-error" data-fs-error="name"></span>
+
+    <input type="email" name="email" placeholder="Email" data-fs-field required>
+    <span class="form-error" data-fs-error="email"></span>
+
+    <textarea name="message" placeholder="Message" rows="4" data-fs-field required></textarea>
+    <span class="form-error" data-fs-error="message"></span>
+
+    <button type="submit" data-fs-submit-btn>Send →</button>
+
+    <div class="form-success" data-fs-success></div>
+    <div class="form-error form-error--form" data-fs-error></div>
+  </form>
+
+  <nav class="footer-social">
+    <a href="https://www.youtube.com/@coolbreezepictures/videos" target="_blank" rel="noopener">YouTube</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://www.instagram.com/cool.breeze.pictures/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+
+  <p class="footer-fine">© <span id="year"></span> Cool Breeze.</p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+<script>
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', { formElement: '#contact-form', formId: 'xzebwyzq' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+</body>
+</html>
